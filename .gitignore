@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.sqlite
+alembic/versions/__pycache__/
+.mypy_cache/
+.idea/
+.vscode/
+__pypackages__/
+.DS_Store
